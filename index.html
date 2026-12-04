@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="stylesheet" href="style.css?v=4" />
 </head>
 <body>
   <!-- Background decoration -->
@@ -116,7 +116,7 @@
           </div>
           <div class="stat">
             <span class="stat-ico">🧠</span>
-            <strong>3+</strong>
+            <strong>4+</strong>
             <small>Projets IA / Data</small>
           </div>
           <div class="stat">
@@ -209,6 +209,42 @@
       </div>
 
       <div class="projects">
+        <!-- Project 0 — featured -->
+        <article class="project featured glass-strong" data-project="candidatures">
+          <div class="project-visual pv-tracker">
+            <div class="dash">
+              <div class="dash-head">
+                <span class="dash-ico">✓</span>
+                <div><b>Mes candidatures</b><small>Une candidature se perd. Six se remarquent.</small></div>
+              </div>
+              <div class="dash-goals">
+                <div><span>Cette semaine</span><i style="--w:60%"></i></div>
+                <div><span>Vers le 1<sup>er</sup> entretien</span><i class="v" style="--w:35%"></i></div>
+              </div>
+              <div class="dash-row"><span>Data Scientist</span><em class="st st-run">En cours</em></div>
+              <div class="dash-row"><span>Ingénieur ML</span><em class="st st-int">Entretien</em></div>
+              <div class="dash-row"><span>Data Analyst</span><em class="st st-sent">Postulé</em></div>
+            </div>
+            <div class="match glass-strong">
+              <svg viewBox="0 0 44 44" class="ring"><circle cx="22" cy="22" r="18" /><circle cx="22" cy="22" r="18" class="ring-val" /></svg>
+              <div><b>72%</b><small>Très bon match</small></div>
+            </div>
+            <div class="mail-toast">✉ Gmail · statut mis à jour</div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span class="tag">Projet personnel · Nouveau</span><span class="date">Déc. 2026 · en cours</span></div>
+            <h4>Mes candidatures — extension Chrome de suivi de candidatures avec IA</h4>
+            <p>Extension Chrome (Manifest V3) qui centralise le suivi des candidatures, évalue l'adéquation CV ↔ offre par IA et met à jour les statuts automatiquement à partir des mails reçus sur Gmail.</p>
+            <ul class="bullets">
+              <li>Score de compatibilité par IA (prompting, sorties structurées, multi-fournisseurs), plan d'action pour améliorer le CV et messages de relance prêts</li>
+              <li>Synchronisation Gmail via OAuth 2.0 : accusés de réception, refus et invitations à un entretien détectés automatiquement</li>
+              <li>Tableau de bord : objectifs hebdomadaires, relances, filtres, export CSV et sauvegarde JSON</li>
+              <li>Conception orientée vie privée, tests automatisés avec Playwright</li>
+            </ul>
+            <p class="project-status"><b>Statut :</b> fonctionnel et testé en environnement simulé ; tests avec clés API réelles et vraie boîte Gmail en cours. <b>Pistes :</b> classement sémantique des mails par IA locale (Gemini Nano dans Chrome), import LinkedIn en un clic, sauvegarde hebdomadaire, Indeed &amp; Welcome to the Jungle.</p>
+            <div class="chips"><span>Chrome MV3</span><span>JavaScript</span><span>API IA / LLM</span><span>Gmail API</span><span>OAuth 2.0</span><span>Playwright</span></div>
+          </div>
+        </article>
         <!-- Project 1 -->
         <article class="project glass-strong" data-project="veille">
           <div class="project-visual pv-terminal">
@@ -425,6 +461,6 @@
     <a href="#accueil" class="to-top" aria-label="Retour en haut">↑</a>
   </footer>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>

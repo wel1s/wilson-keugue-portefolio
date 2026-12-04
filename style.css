@@ -194,6 +194,37 @@ section { position: relative; }
 
 .mini-pill { position: absolute; bottom: 12px; right: 14px; font-size: 11px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,.85); border: 1px solid #fff; box-shadow: var(--shadow-sm); }
 
+/* featured project */
+.project.featured { grid-column: 1 / -1; flex-direction: row; }
+.project.featured .project-visual { width: 48%; height: auto; min-height: 330px; flex-shrink: 0; }
+.project-status { font-size: 12.5px !important; color: var(--muted) !important; background: rgba(237,233,254,.45); border: 1px solid #ede9fe; border-radius: 12px; padding: 10px 12px; }
+.project-status b { color: var(--ink-2); }
+
+/* tracker visual */
+.pv-tracker { background: linear-gradient(135deg, #dcfce7 0%, #e0e7ff 55%, #f3e8ff 100%); }
+.dash { width: 74%; background: #fff; border-radius: 14px; padding: 14px; box-shadow: 0 20px 40px -18px rgba(30,20,60,.35); transform: translate(-8%, 4%); display: flex; flex-direction: column; gap: 9px; }
+.dash-head { display: flex; align-items: center; gap: 9px; }
+.dash-head b { display: block; font-size: 13px; }
+.dash-head small { font-size: 9.5px; color: var(--muted); }
+.dash-ico { width: 26px; height: 26px; border-radius: 7px; background: #1e3a5f; color: #4ade80; display: grid; place-items: center; font-size: 13px; font-weight: 800; }
+.dash-goals { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.dash-goals div { border: 1px solid #eef0f4; border-radius: 8px; padding: 6px 8px; }
+.dash-goals span { font-size: 9px; font-weight: 600; display: block; margin-bottom: 5px; }
+.dash-goals i { display: block; height: 4px; border-radius: 4px; background: linear-gradient(90deg, #1e3a5f var(--w), #eef0f4 var(--w)); }
+.dash-goals i.v { background: linear-gradient(90deg, #7c3aed var(--w), #eef0f4 var(--w)); }
+.dash-row { display: flex; justify-content: space-between; align-items: center; font-size: 10.5px; padding: 6px 2px; border-top: 1px solid #f1f2f6; }
+.st { font-style: normal; font-size: 9px; font-weight: 600; padding: 3px 8px; border-radius: 999px; }
+.st-run { background: #fef3c7; color: #b45309; }
+.st-int { background: #ede9fe; color: #6d28d9; }
+.st-sent { background: #dbeafe; color: #1d4ed8; }
+.match { position: absolute; top: 18px; right: 16px; display: flex; align-items: center; gap: 8px; padding: 9px 12px; animation: float 6s ease-in-out infinite; }
+.match b { display: block; font-size: 15px; color: #15803d; line-height: 1.1; }
+.match small { font-size: 10px; color: var(--ink-2); }
+.ring { width: 38px; height: 38px; transform: rotate(-90deg); }
+.ring circle { fill: none; stroke: #e5e7eb; stroke-width: 5; }
+.ring .ring-val { stroke: #15803d; stroke-linecap: round; stroke-dasharray: 113; stroke-dashoffset: 31.6; }
+.mail-toast { position: absolute; bottom: 14px; right: 14px; background: #15803d; color: #fff; font-size: 11px; font-weight: 600; padding: 7px 12px; border-radius: 999px; box-shadow: 0 8px 20px -8px #15803d; }
+
 /* terminal visual */
 .pv-terminal { background: linear-gradient(135deg, #ede9fe, #e0e7ff); }
 .term { width: 78%; background: #16141f; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 40px -18px rgba(30,20,60,.6); transform: rotate(-2deg); }
@@ -318,6 +349,8 @@ section { position: relative; }
   .hero-visual { order: -1; min-height: 360px; }
   .about, .contact { grid-template-columns: 1fr; }
   .projects { grid-template-columns: 1fr; }
+  .project.featured { flex-direction: column; }
+  .project.featured .project-visual { width: 100%; min-height: 260px; }
   .cards-3 { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
@@ -336,6 +369,10 @@ section { position: relative; }
   .orb-badge { width: 50px; height: 50px; left: 2px; }
   .deco-sphere { display: none; }
   .brand-text small { display: none; }
+  .project.featured .project-visual { min-height: 340px; }
+  .dash { width: 88%; transform: translateY(12%); }
+  .match { top: 10px; right: 10px; padding: 7px 10px; }
+  .mail-toast { bottom: 10px; right: 10px; font-size: 10px; }
   .tech-grid { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 8px; }
   .tech { padding: 12px 4px 10px; }
   .tech span { font-size: 10.5px; }
