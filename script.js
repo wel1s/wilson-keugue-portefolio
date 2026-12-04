@@ -1,5 +1,5 @@
 // ===== Technologies =====
-const DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons";
+const DEVICON = "assets/icons/devicon";
 const TECH = [
   // Langages
   { name: "Python", cat: "lang", icon: `${DEVICON}/python/python-original.svg` },
@@ -14,15 +14,15 @@ const TECH = [
   { name: "NumPy", cat: "ml", icon: `${DEVICON}/numpy/numpy-original.svg` },
   { name: "Pandas", cat: "ml", icon: `${DEVICON}/pandas/pandas-original.svg` },
   { name: "Matplotlib", cat: "ml", icon: `${DEVICON}/matplotlib/matplotlib-original.svg` },
-  { name: "Seaborn", cat: "ml", icon: "assets/logos/seaborn.png?v=3" },
+  { name: "Seaborn", cat: "ml", icon: "assets/logos/seaborn.png?v=7" },
   { name: "Apache Spark", cat: "ml", icon: `${DEVICON}/apachespark/apachespark-original.svg` },
   { name: "Hadoop", cat: "ml", icon: `${DEVICON}/hadoop/hadoop-original.svg` },
-  { name: "OpenClaw", cat: "ml", icon: "assets/logos/openclaw.png?v=3" },
+  { name: "OpenClaw", cat: "ml", icon: "assets/logos/openclaw.png?v=7" },
   // Frameworks
   { name: "Spring Boot", cat: "fw", icon: `${DEVICON}/spring/spring-original.svg` },
   { name: "Django", cat: "fw", icon: `${DEVICON}/django/django-plain.svg` },
   { name: "Next.js", cat: "fw", icon: `${DEVICON}/nextjs/nextjs-original.svg` },
-  { name: "Payload CMS", cat: "fw", icon: "assets/logos/payload.png?v=3" },
+  { name: "Payload CMS", cat: "fw", icon: "assets/logos/payload.png?v=7" },
   // Bases de données
   { name: "PostgreSQL", cat: "db", icon: `${DEVICON}/postgresql/postgresql-original.svg` },
   { name: "MySQL", cat: "db", icon: `${DEVICON}/mysql/mysql-original.svg` },
@@ -84,13 +84,6 @@ navLinks.querySelectorAll("a").forEach((a) =>
     burger.setAttribute("aria-expanded", "false");
   })
 );
-
-// ===== Reveal on scroll =====
-const io = new IntersectionObserver(
-  (entries) => entries.forEach((e) => e.isIntersecting && (e.target.classList.add("visible"), io.unobserve(e.target))),
-  { threshold: 0.08 }
-);
-document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
 // ===== Active nav link =====
 const sections = [...document.querySelectorAll("main section[id]")];
