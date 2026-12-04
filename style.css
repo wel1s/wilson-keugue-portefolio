@@ -333,7 +333,32 @@ section { position: relative; }
 .to-top { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-size: 16px; background: rgba(255,255,255,.8); box-shadow: var(--hairline), var(--lift); color: var(--ink); transition: transform 160ms var(--ease-out); }
 .to-top:active { transform: scale(0.95); }
 
-/* ---------- Hover (pointer devices only: no sticky hover after a tap) ---------- */
+/* ---------- QR code dialog ---------- */
+.qr-open .i { width: 16px; height: 16px; }
+.qr-dialog { margin: auto; border: 0; padding: 0; background: transparent; max-width: calc(100% - 32px); overflow: visible; color: var(--ink); }
+.qr-dialog::backdrop { background: rgba(18, 18, 28, 0.35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.qr-panel { position: relative; width: 364px; max-width: 100%; padding: 28px 26px 24px; border-radius: 26px; text-align: center;
+  background: #fff; box-shadow: var(--hairline), 0 24px 60px -20px rgba(40, 32, 90, 0.35); }
+.qr-panel h3 { font-size: 19px; letter-spacing: -0.02em; margin-bottom: 18px; }
+.qr-frame { width: 240px; max-width: 100%; margin: 0 auto 12px; padding: 10px; border-radius: 18px; background: #fff; box-shadow: var(--hairline); }
+.qr-frame img { width: 100%; height: auto; image-rendering: pixelated; }
+.qr-url { font-size: 12.5px; color: var(--muted); margin-bottom: 18px; overflow-wrap: anywhere; }
+.qr-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.qr-actions .i { width: 15px; height: 15px; }
+.qr-copy-ico { display: inline-flex; }
+.qr-close { position: absolute; top: 14px; right: 14px; width: 34px; height: 34px; border: 0; border-radius: 50%; display: grid; place-items: center;
+  background: #f4f3fa; color: var(--ink-2); font-size: 17px; cursor: pointer; transition: transform 160ms var(--ease-out), background-color 150ms ease; }
+.qr-close:active { transform: scale(0.95); }
+/* Modal: stays centred, scales from 0.96 (never from 0). Enter 250ms, exit faster (180ms). */
+.qr-dialog[open] .qr-panel { animation: qr-in 250ms var(--ease-out) both; }
+.qr-dialog[open]::backdrop { animation: appear 250ms ease both; }
+.qr-dialog.closing .qr-panel { animation: qr-out 180ms var(--ease-out) both; }
+.qr-dialog.closing::backdrop { animation: disappear 180ms ease both; }
+@keyframes qr-in { from { opacity: 0; transform: scale(0.96); } }
+@keyframes qr-out { to { opacity: 0; transform: scale(0.97); } }
+@keyframes disappear { to { opacity: 0; } }
+
+: no sticky hover after a tap) ---------- */
 @media (hover: hover) and (pointer: fine) {
   .nav-links a:hover { color: var(--ink); background: rgba(255,255,255,.6); }
   .btn-dark:hover { background: linear-gradient(180deg, #2e2c3d, #16151f); }
@@ -341,6 +366,7 @@ section { position: relative; }
   .tab:not(.active):hover { background: rgba(255,255,255,.9); color: var(--ink); }
   .service-card:hover, .project:hover, .tech:hover, .step:hover, .quote-card:hover { box-shadow: var(--hairline-hover), inset 0 1px 0 #fff, var(--lift); }
   .contact-list a:hover { color: var(--purple); }
+  .qr-close:hover { background: #ebe9f5; }
 }
 
 /* ---------- Accessibility ---------- */
@@ -348,7 +374,9 @@ section { position: relative; }
   html { scroll-behavior: auto; }
   /* Keep the fades, drop the movement */
   .hero .eyebrow, .hero h1, .hero h2, .hero .lead, .hero .status-pill, .hero .hero-actions, .hero .trusted, .portrait, .float-card, .orb-badge { animation: appear 300ms ease both; }
-  .btn:active, .tab:active, .to-top:active { transform: none; }
+  .btn:active, .tab:active, .to-top:active, .qr-close:active { transform: none; }
+  .qr-dialog[open] .qr-panel { animation: appear 200ms ease both; }
+  .qr-dialog.closing .qr-panel { animation: disappear 150ms ease both; }
 }
 @media (prefers-reduced-transparency: reduce) {
   .glass, .glass-strong, .nav-links { background: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
@@ -396,6 +424,8 @@ section { position: relative; }
   .orb-badge { width: 50px; height: 50px; left: 2px; }
   .deco-sphere { display: none; }
   .brand-text small { display: none; }
+  .footer { flex-wrap: wrap; }
+  .footer p { flex-basis: calc(100% - 42px); }
   .match { top: 10px; right: 10px; padding: 6px 9px; }
   .match small, .dash-head small { display: none; }
   .ring { width: 30px; height: 30px; }
