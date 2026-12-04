@@ -109,3 +109,41 @@ document.getElementById("contactForm").addEventListener("submit", (e) => {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// ===== QR code dialog =====
+const qrDialog = document.getElementById("qrDialog");
+const qrCopyLabel = document.getElementById("qrCopyLabel");
+const qrCopyIco = document.querySelector(".qr-copy-ico");
+const ICON_COPY = `<svg class="i" aria-hidden="true"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>`;
+const ICON_CHECK = `<svg class="i" aria-hidden="true"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 6 9 17l-5-5"/></svg>`;
+const PORTFOLIO_URL = "https://wel1s.github.io/wilson-keugue-portefolio/";
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+document.getElementById("qrOpen").addEventListener("click", () => {
+  qrDialog.classList.remove("closing");
+  qrDialog.showModal();
+});
+
+const closeQr = () => {
+  if (!qrDialog.open || qrDialog.classList.contains("closing")) return;
+  qrDialog.classList.add("closing");
+  const done = () => { qrDialog.classList.remove("closing"); qrDialog.close(); };
+  // Short exit animation, but never wait on it if it cannot play.
+  setTimeout(done, reduceMotion.matches ? 150 : 180);
+};
+document.getElementById("qrClose").addEventListener("click", closeQr);
+// Click on the backdrop closes the dialog
+qrDialog.addEventListener("click", (e) => { if (e.target === qrDialog) closeQr(); });
+// Escape: keyboard action, close immediately (no animation)
+qrDialog.addEventListener("cancel", () => qrDialog.classList.remove("closing"));
+
+document.getElementById("qrCopy").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(PORTFOLIO_URL);
+    qrCopyLabel.textContent = "Lien copié";
+    qrCopyIco.innerHTML = ICON_CHECK;
+  } catch {
+    qrCopyLabel.textContent = PORTFOLIO_URL;
+  }
+  setTimeout(() => { qrCopyLabel.textContent = "Copier le lien"; qrCopyIco.innerHTML = ICON_COPY; }, 2000);
+});

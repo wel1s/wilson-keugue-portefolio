@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=8" />
+  <link rel="stylesheet" href="style.css?v=9" />
 </head>
 <body>
   <!-- Background decoration -->
@@ -258,7 +258,7 @@
               <li>Scripts Python &amp; Bash orchestrés par Cron sous Ubuntu</li>
               <li>50 à 80 articles traités / jour, 5 à 7 retenus</li>
             </ul>
-            <div class="chips"><span><img src="assets/icons/devicon/python/python-original.svg" alt="" />Python</span><span><img src="assets/icons/sparkles.svg" alt="" />LLM</span><span><img src="assets/logos/openclaw.png?v=8" alt="" />OpenClaw</span><span><img src="assets/icons/devicon/bash/bash-original.svg" alt="" />Bash</span><span><img src="assets/icons/clock.svg" alt="" />Cron</span><span><img src="assets/icons/telegram.svg" alt="" />Telegram</span></div>
+            <div class="chips"><span><img src="assets/icons/devicon/python/python-original.svg" alt="" />Python</span><span><img src="assets/icons/sparkles.svg" alt="" />LLM</span><span><img src="assets/logos/openclaw.png?v=9" alt="" />OpenClaw</span><span><img src="assets/icons/devicon/bash/bash-original.svg" alt="" />Bash</span><span><img src="assets/icons/clock.svg" alt="" />Cron</span><span><img src="assets/icons/telegram.svg" alt="" />Telegram</span></div>
           </div>
         </article>
 
@@ -345,7 +345,7 @@
               <li>Payload CMS &amp; PostgreSQL pour gérer événements, programmes, projets et utilisateurs</li>
               <li>Développement des fonctionnalités de bout en bout</li>
             </ul>
-            <div class="chips"><span><img src="assets/icons/devicon/nextjs/nextjs-original.svg" alt="" />Next.js</span><span><img src="assets/logos/payload.png?v=8" alt="" />Payload CMS</span><span><img src="assets/icons/devicon/postgresql/postgresql-original.svg" alt="" />PostgreSQL</span><span><img src="assets/icons/devicon/vercel/vercel-original.svg" alt="" />Vercel</span></div>
+            <div class="chips"><span><img src="assets/icons/devicon/nextjs/nextjs-original.svg" alt="" />Next.js</span><span><img src="assets/logos/payload.png?v=9" alt="" />Payload CMS</span><span><img src="assets/icons/devicon/postgresql/postgresql-original.svg" alt="" />PostgreSQL</span><span><img src="assets/icons/devicon/vercel/vercel-original.svg" alt="" />Vercel</span></div>
           </div>
         </article>
       </div>
@@ -449,9 +449,27 @@
   <footer class="footer">
     <span class="logo sm">WK</span>
     <p>© <span id="year"></span> Wilson Brice Keugue Dongmo · Conçu avec soin à Cergy</p>
+    <button type="button" class="btn btn-dark btn-sm qr-open" id="qrOpen" aria-haspopup="dialog"><svg class="i" aria-hidden="true"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></svg> QR code du portfolio</button>
     <a href="#accueil" class="to-top" aria-label="Retour en haut"><svg class="i" aria-hidden="true"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a>
   </footer>
 
-  <script src="script.js?v=8"></script>
+  <!-- QR code -->
+  <dialog class="qr-dialog" id="qrDialog" aria-labelledby="qrTitle">
+    <div class="qr-panel">
+      <button type="button" class="qr-close" id="qrClose" aria-label="Fermer"><svg class="i" aria-hidden="true"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      <p class="eyebrow">Partager</p>
+      <h3 id="qrTitle">Scannez pour voir mon portfolio</h3>
+      <div class="qr-frame">
+        <img src="assets/qr/qr-portfolio.svg" alt="QR code vers wel1s.github.io/wilson-keugue-portefolio" width="240" height="240" />
+      </div>
+      <p class="qr-url">wel1s.github.io/wilson-keugue-portefolio</p>
+      <div class="qr-actions">
+        <button type="button" class="btn btn-light btn-sm" id="qrCopy"><span class="qr-copy-ico"><svg class="i" aria-hidden="true"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></span><span id="qrCopyLabel">Copier le lien</span></button>
+        <a class="btn btn-dark btn-sm" href="assets/qr/qr-portfolio.png" download="QR_portfolio_Wilson_Keugue.png"><svg class="i" aria-hidden="true"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg> Télécharger</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js?v=9"></script>
 </body>
 </html>
