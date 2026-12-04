@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=5" />
 </head>
 <body>
   <!-- Background decoration -->
@@ -116,7 +116,7 @@
           </div>
           <div class="stat">
             <span class="stat-ico">🧠</span>
-            <strong>3+</strong>
+            <strong>4+</strong>
             <small>Projets IA / Data</small>
           </div>
           <div class="stat">
@@ -209,6 +209,116 @@
       </div>
 
       <div class="projects">
+        <!-- Project 0 — featured -->
+        <article class="project featured glass-strong" data-project="candidatures">
+          <div class="project-visual pv-tracker">
+            <div class="li-btn">＋ Suivre cette candidature</div>
+            <div class="dash">
+              <div class="dash-head">
+                <span class="dash-ico">✓</span>
+                <div><b>Mes candidatures</b><small>Une candidature se perd. Six se remarquent.</small></div>
+              </div>
+              <div class="dash-goals">
+                <div><span>Cette semaine</span><i style="--w:60%"></i></div>
+                <div><span>Vers 50 candidatures</span><i class="v" style="--w:35%"></i></div>
+              </div>
+              <div class="dash-row"><span>Data Scientist</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><em class="st st-run">En cours</em></div>
+              <div class="dash-row"><span>Ingénieur ML</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><em class="st st-int">Entretien</em></div>
+              <div class="dash-row"><span>Data Analyst</span><span class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span><em class="st st-sent">Postulé</em></div>
+            </div>
+            <div class="match glass-strong">
+              <svg viewBox="0 0 44 44" class="ring"><circle cx="22" cy="22" r="18" /><circle cx="22" cy="22" r="18" class="ring-val" /></svg>
+              <div><b>72%</b><small>Matching CV / offre</small></div>
+            </div>
+            <div class="mail-toast">✉ Gmail · En cours → Entretien</div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span class="tag">Projet personnel · Nouveau</span><span class="date">Version 3.2 · en cours</span></div>
+            <h4>Suivi Candidatures LinkedIn — extension Chrome + IA</h4>
+            <p>Une extension Chrome qui transforme la recherche de stage en processus suivi : un clic sur une offre LinkedIn l'enregistre, une IA calcule le matching avec mon CV et rédige les messages de candidature, et Gmail met à jour automatiquement le statut de chaque candidature chaque matin.</p>
+            <ul class="bullets">
+              <li>Capture en un clic sur LinkedIn : extraction en cascade (sélecteurs CSS, JSON-LD, titre de l'onglet) et anti-doublons</li>
+              <li>% de matching CV / offre, synthèse et 3 améliorations prioritaires ; bibliothèque de plusieurs CV</li>
+              <li>Rédaction automatique des messages pour les 6 canaux de candidature, envoi en un clic via Gmail</li>
+              <li>Suivi Gmail en lecture seule, classement par règles locales sans IA : un statut ne recule jamais, chaque mise à jour est annulable</li>
+            </ul>
+            <div class="kpis">
+              <div><b>~3 700</b><small>lignes de code</small></div>
+              <div><b>22</b><small>fichiers</small></div>
+              <div><b>4</b><small>fournisseurs d'IA</small></div>
+              <div><b>17/17</b><small>mails de test bien classés</small></div>
+            </div>
+            <div class="chips"><span>Chrome MV3</span><span>JavaScript</span><span>Gemini</span><span>Mistral</span><span>Groq</span><span>Claude</span><span>Gmail API</span><span>OAuth 2.0</span><span>Playwright</span></div>
+          </div>
+
+          <details class="case">
+            <summary><span>Voir l'étude de cas</span><span class="case-arrow">↓</span></summary>
+            <div class="case-grid">
+              <section class="case-block">
+                <h5>Le problème</h5>
+                <ul>
+                  <li>En postulant à des dizaines d'offres, on perd vite le fil : où ai-je postulé, avec quel CV, qui m'a répondu ?</li>
+                  <li>Multiplier les canaux pour chaque offre (offre, page entreprise, DSI/manager, formulaire « Nous contacter », mail RH, mail pro d'un salarié) est efficace, mais très chronophage à la main.</li>
+                  <li>Il faut en moyenne ~50 candidatures pour décrocher un entretien : il faut un outil qui tient la cadence.</li>
+                </ul>
+              </section>
+              <section class="case-block">
+                <h5>Ce que fait l'outil</h5>
+                <ol class="features">
+                  <li><b>Capture LinkedIn</b> — bouton flottant ; poste, entreprise, lieu, mode, contrat, description et lien extraits automatiquement.</li>
+                  <li><b>Matching CV / offre</b> — % de correspondance avec code couleur, synthèse, 3 améliorations ; un CV par type de poste, import PDF.</li>
+                  <li><b>Messages des 6 canaux</b> — générés en arrière-plan, liens de recherche ciblés pour trouver les contacts, modifiables, compteur de caractères.</li>
+                  <li><b>Coaching CV</b> — « Challenger mon CV » (entraînement type entretien noté) et « Adapter mon CV » à l'offre, sans rien inventer.</li>
+                  <li><b>Suivi Gmail</b> — chaque matin : accusé de réception, test technique, entretien, refus, offre ; cas ambigus dans une file « À vérifier ».</li>
+                  <li><b>Tableau de bord</b> — filtres, tri, notes, relances après X jours, objectifs hebdomadaires, export CSV et sauvegarde JSON.</li>
+                </ol>
+              </section>
+              <section class="case-block case-wide">
+                <h5>Choix techniques</h5>
+                <dl class="tech-table">
+                  <dt>Plateforme</dt><dd>Extension Chrome Manifest V3, JavaScript vanilla, HTML/CSS</dd>
+                  <dt>Architecture</dt><dd>Content script (LinkedIn), service worker (tâches de fond, alarmes), pages d'extension (tableau, plan d'action, paramètres)</dd>
+                  <dt>Stockage</dt><dd><code>chrome.storage.local</code> — données 100 % locales</dd>
+                  <dt>IA</dt><dd>Client multi-fournisseurs : Google Gemini, Mistral, Groq et Claude (Anthropic), avec bascule automatique vers une IA de secours si quota atteint</dd>
+                  <dt>Sorties structurées</dt><dd>Appel d'outil forcé (Claude) ou mode JSON + schéma (autres fournisseurs)</dd>
+                  <dt>Gmail</dt><dd>API Gmail, OAuth 2.0 via <code>chrome.identity</code>, scope <code>gmail.readonly</code>, identifiant d'extension fixe</dd>
+                  <dt>Planification</dt><dd><code>chrome.alarms</code> : vérification horaire + rattrapage si Chrome était fermé</dd>
+                  <dt>Rendu</dt><dd>Mini-moteur Markdown maison, sécurisé (échappement HTML)</dd>
+                  <dt>Tests</dt><dd>Bout en bout avec Playwright (Chromium + extension chargée, LinkedIn / IA / Gmail simulés) ; tests unitaires Node du classement des mails</dd>
+                </dl>
+              </section>
+              <section class="case-block case-privacy">
+                <h5>🔒 Respect de la vie privée</h5>
+                <ul>
+                  <li>Toutes les données restent dans le navigateur ; aucun serveur.</li>
+                  <li>E-mail et téléphone ne sont jamais envoyés à l'IA : l'extension les ajoute elle-même sous la signature.</li>
+                  <li>Gmail en lecture seule ; seuls les mails des entreprises suivies sont analysés, localement et sans IA.</li>
+                  <li>Choix du fournisseur d'IA selon sa politique de données.</li>
+                </ul>
+              </section>
+              <section class="case-block">
+                <h5>Défis &amp; solutions</h5>
+                <ul>
+                  <li><b>LinkedIn change souvent</b> → stratégies d'extraction en cascade + saisie manuelle de secours.</li>
+                  <li><b>Coût de l'IA</b> → API gratuites (Gemini, Mistral, Groq), IA de secours automatique, mode « copier le prompt » sans clé.</li>
+                  <li><b>Faux positifs</b> → un accusé de réception (« sans nouvelles sous 5 semaines… ») était classé comme refus : filtrage des phrases conditionnelles ; 17 mails de test correctement classés.</li>
+                  <li><b>Leçon apprise</b> → changer l'identifiant d'une extension crée un nouvel espace de stockage : identifiant désormais fixe, sauvegarde régulière recommandée.</li>
+                </ul>
+              </section>
+              <section class="case-block case-wide case-next">
+                <h5>État du projet &amp; suite</h5>
+                <p>Fonctionnel et testé en environnement simulé ; tests avec clés API réelles et vraie boîte Gmail en cours.</p>
+                <div class="next-chips">
+                  <span>🧠 Classement sémantique des mails par IA locale (Gemini Nano dans Chrome)</span>
+                  <span>⚡ Import en un clic depuis « Candidatures envoyées » de LinkedIn</span>
+                  <span>💾 Sauvegarde automatique hebdomadaire</span>
+                  <span>🌐 Indeed &amp; Welcome to the Jungle</span>
+                </div>
+              </section>
+            </div>
+          </details>
+        </article>
+
         <!-- Project 1 -->
         <article class="project glass-strong" data-project="veille">
           <div class="project-visual pv-terminal">
@@ -231,7 +341,7 @@
               <li>Scripts Python &amp; Bash orchestrés par Cron sous Ubuntu</li>
               <li>50 à 80 articles traités / jour, 5 à 7 retenus</li>
             </ul>
-            <div class="chips"><span>Python</span><span>LLM</span><span>OpenClaw</span><span>Bash</span><span>Cron</span><span>Telegram</span></div>
+            <div class="chips"><span>Python</span><span>LLM</span><span><img src="assets/logos/openclaw.png?v=3" alt="" />OpenClaw</span><span>Bash</span><span>Cron</span><span>Telegram</span></div>
           </div>
         </article>
 
@@ -318,7 +428,7 @@
               <li>Payload CMS &amp; PostgreSQL pour gérer événements, programmes, projets et utilisateurs</li>
               <li>Développement des fonctionnalités de bout en bout</li>
             </ul>
-            <div class="chips"><span>Next.js</span><span>Payload CMS</span><span>PostgreSQL</span><span>Vercel</span></div>
+            <div class="chips"><span>Next.js</span><span><img src="assets/logos/payload.png?v=3" alt="" />Payload CMS</span><span>PostgreSQL</span><span>Vercel</span></div>
           </div>
         </article>
       </div>
@@ -425,6 +535,6 @@
     <a href="#accueil" class="to-top" aria-label="Retour en haut">↑</a>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
