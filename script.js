@@ -85,13 +85,6 @@ navLinks.querySelectorAll("a").forEach((a) =>
   })
 );
 
-// ===== Reveal on scroll =====
-const io = new IntersectionObserver(
-  (entries) => entries.forEach((e) => e.isIntersecting && (e.target.classList.add("visible"), io.unobserve(e.target))),
-  { threshold: 0.08 }
-);
-document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
-
 // ===== Active nav link =====
 const sections = [...document.querySelectorAll("main section[id]")];
 const links = [...navLinks.querySelectorAll("a")];
