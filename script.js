@@ -14,15 +14,15 @@ const TECH = [
   { name: "NumPy", cat: "ml", icon: `${DEVICON}/numpy/numpy-original.svg` },
   { name: "Pandas", cat: "ml", icon: `${DEVICON}/pandas/pandas-original.svg` },
   { name: "Matplotlib", cat: "ml", icon: `${DEVICON}/matplotlib/matplotlib-original.svg` },
-  { name: "Seaborn", cat: "ml", icon: "assets/logos/seaborn.png" },
+  { name: "Seaborn", cat: "ml", icon: "assets/logos/seaborn.png?v=3" },
   { name: "Apache Spark", cat: "ml", icon: `${DEVICON}/apachespark/apachespark-original.svg` },
   { name: "Hadoop", cat: "ml", icon: `${DEVICON}/hadoop/hadoop-original.svg` },
-  { name: "OpenClaw", cat: "ml", icon: "assets/logos/openclaw.png" },
+  { name: "OpenClaw", cat: "ml", icon: "assets/logos/openclaw.png?v=3" },
   // Frameworks
   { name: "Spring Boot", cat: "fw", icon: `${DEVICON}/spring/spring-original.svg` },
   { name: "Django", cat: "fw", icon: `${DEVICON}/django/django-plain.svg` },
   { name: "Next.js", cat: "fw", icon: `${DEVICON}/nextjs/nextjs-original.svg` },
-  { name: "Payload CMS", cat: "fw", icon: "assets/logos/payload.png" },
+  { name: "Payload CMS", cat: "fw", icon: "assets/logos/payload.png?v=3" },
   // Bases de données
   { name: "PostgreSQL", cat: "db", icon: `${DEVICON}/postgresql/postgresql-original.svg` },
   { name: "MySQL", cat: "db", icon: `${DEVICON}/mysql/mysql-original.svg` },

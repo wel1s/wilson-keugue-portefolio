@@ -189,7 +189,8 @@ section { position: relative; }
 .bullets li { font-size: 13px; color: var(--muted); padding-left: 16px; position: relative; }
 .bullets li::before { content: ""; position: absolute; left: 2px; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: var(--purple-2); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
-.chips span { font-size: 11px; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.85); border: 1px solid #ece8fb; color: var(--ink-2); }
+.chips span { font-size: 11px; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.85); border: 1px solid #ece8fb; color: var(--ink-2); display: inline-flex; align-items: center; gap: 5px; }
+.chips img { width: 13px; height: 13px; object-fit: contain; }
 
 .mini-pill { position: absolute; bottom: 12px; right: 14px; font-size: 11px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,.85); border: 1px solid #fff; box-shadow: var(--shadow-sm); }
 
